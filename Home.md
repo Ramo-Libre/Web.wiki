@@ -6,6 +6,6 @@ Los temas a tratar en esta wiki son:
 - [Diagrama de Contexto](https://github.com/madmti/Ramo-Libre-Web/wiki/Diagrama-de-Contexto)
 - [Modelo de Dominio](https://github.com/madmti/Ramo-Libre-Web/wiki/Modelo-de-Dominio)
 - [Requisitos Funcionales y No Funcionales](https://github.com/madmti/Ramo-Libre-Web/wiki/Requisitos)
-- Diagramas de Secuencia _(aun nose si va)_
+- [Diagramas de Secuencia](https://github.com/madmti/Ramo-Libre-Web/wiki/Diagramas-de-Secuencia)
 
 El análisis de este software lo estoy haciendo solo ;( así que probablemente van a haber muchas cosas que mejorar.
