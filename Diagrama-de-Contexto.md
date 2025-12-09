@@ -14,3 +14,8 @@
 - Servicios del Dispositivo
 
 > **¿Porque incluí Servicios del Dispositivo?**: La app **vive** en diferentes dispositivos con distintos servicios para sus funcionalidades disponibles. Por lo que estos servicios son externos al sistema.
+
+## Comentarios
+
+Aun que el diagrama de contexto es bastante simple, creo que había que dejar claro que el sistema esta pensado para ser lo mas simple posible dentro de su implementación, externalizando los servicios de storage, autenticacion y dejandolo sin backend (solo agrega mas costo).
+
