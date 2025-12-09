@@ -1,0 +1,11 @@
+Hola, en esta wiki documentare el proceso de creación de esta app, para poder mejorarla en un futuro y por si alguien quisiese contribuir o aportar con ideas que pueda tener conciencia del porque de la app y cuales son sus objetivos.
+
+Los temas a tratar en esta wiki son:
+
+- [Introducción](https://github.com/madmti/Ramo-Libre-Web/wiki/Introduccion)
+- [Diagrama de Contexto](https://github.com/madmti/Ramo-Libre-Web/wiki/Diagrama-de-Contexto)
+- [Modelo de Dominio](https://github.com/madmti/Ramo-Libre-Web/wiki/Modelo-de-Dominio)
+- Diagramas de Secuencia _(aun nose si va)_
+- Requisitos Funcionales y No Funcionales
+
+El análisis de este software lo estoy haciendo solo ;( así que probablemente van a haber muchas cosas que mejorar.
