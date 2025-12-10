@@ -7,5 +7,6 @@ Los temas a tratar en esta wiki son:
 - [Modelo de Dominio](https://github.com/madmti/Ramo-Libre-Web/wiki/Modelo-de-Dominio)
 - [Requisitos Funcionales y No Funcionales](https://github.com/madmti/Ramo-Libre-Web/wiki/Requisitos)
 - [Diagramas de Secuencia](https://github.com/madmti/Ramo-Libre-Web/wiki/Diagramas-de-Secuencia)
+- [UI/UX](https://github.com/madmti/Ramo-Libre-Web/wiki/UI-UX)
 
 El análisis de este software lo estoy haciendo solo ;( así que probablemente van a haber muchas cosas que mejorar.
