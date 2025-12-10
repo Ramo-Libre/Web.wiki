@@ -13,5 +13,10 @@ Debe haber la menor fricción posible para poder utilizar los recursos/funcional
 - **Notas**: Predicciones y estado de las reglas de aprobación.
 - **Calendario**: Calendario de eventos con diferentes vistas y filtros.
 - **Ramos**: Vista de Gestión, donde se configuran los ramos. (Aquí no hay que profundizar en la URL, la información debe estar disponible al seleccionar el ramo)
-- **Config**: Configuracion de preferencias, login/sincronizacion y cambiar/seleccionar el semestre.
+- **Config**: Configuración de preferencias, login/sincronización y cambiar/seleccionar el semestre.
 
+## Responsive
+
+Aquí la idea es dejarle la responsabilidad de adaptarse a la pantalla a los `+layouts.svelte`, para evitar aplicar "over-engineering" al ajustar la interfaz a distintas pantallas. Los `+pages.svelte` se preocupan del contenido y no de la pantalla del dispositivo.
+
+Un ejemplo de esto es utilizar el root layout para utilizar un top-navbar en PC y un bottom-navbar en MOVIL simplemente cambiando la distribución del contenido y los items de la navegación, sean cual sean los componentes que estos contengan.
