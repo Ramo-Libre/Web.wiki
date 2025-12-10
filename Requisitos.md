@@ -38,7 +38,7 @@ El avance de los requisitos se realiza a través de **Github Projects**. Para ma
 
 - [#18](https://github.com/madmti/Ramo-Libre-Web/issues/18) **Inicializar proyecto**
 - [#19](https://github.com/madmti/Ramo-Libre-Web/issues/19) **Configuracion de Cloudflare**
-- [#20](https://github.com/madmti/Ramo-Libre-Web/issues/20) **Estandarizar Calidad**
+- [#20](https://github.com/madmti/Ramo-Libre-Web/issues/20) **Estandarizar github**
 - [#21](https://github.com/madmti/Ramo-Libre-Web/issues/21) **Verificacion Continua**
 - [#22](https://github.com/madmti/Ramo-Libre-Web/issues/22) **Semver release y Deploy**
 
