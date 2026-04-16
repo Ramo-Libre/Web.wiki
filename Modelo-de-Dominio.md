@@ -3,83 +3,66 @@
 Es importante tener en cuenta que esta app utilizara [GradeSolver](https://github.com/madmti/GradeSolver) como motor para las predicciones. Esta herramienta tiene una entrada y salida bien definidas, por lo que en el modelo de dominio se verán campos/atributos que referencian a inputs/outputs de la herramienta.
 
 ## Modelo
+<img alt="Diagrama de Contexto" src="https://github.com/user-attachments/assets/916d5f3d-87db-4e13-8dfb-13a97f557022" />
 
-```mermaid
-classDiagram
-    Estudiante "1" --> "0..*" Semestre : cursa
-    Semestre "1" --> "1..*" Ramo : contiene
-    
-    Ramo "1" --> "0..*" Horario : tiene bloques
-    Ramo "1" --> "1..*" Evaluacion : se compone de
-    Ramo "1" --> "1..*" Regla : se rige por
-    
-    Evaluacion "0..1" --> "0..1" Evento : se agenda en
-    Ramo "1" --> "0..*" Evento : tiene hitos
+### Estudiante
+- `id` : *String*
+- `nombre` : *String*
+- `email` : *String*
+> Nótese que esta información proviene del **Proveedor de Identidad**.
 
-    Ramo "1" ..> "0..1" Prediccion : genera
+### Semestre
+- `nombre` : *String*
 
-    Prediccion "1" --> "1..*" EstadoRegla : detalla cumplimiento
-    Prediccion "1" --> "0..*" NotaSugerida : propone notas
+### Ramo
+- `id` : *UUID*
+- `nombre` : *String*
+- `color` : *String*
 
-    class Estudiante {
-        +String nombre
-        +String correo
-    }
+### Horario
+- `id` : *UUID*
+- `dia` : *L/M/X/J/V/S*
+- `inicio` : *Date* (HH:mm)
+- `fin` : *Date* (HH:mm)
+- `lugar` : *String?*
+- `tipo` : *clase/lab/ayudantia/taller*
 
-    class Semestre {
-        +String nombre [ Ej: "2025-1" ]
-        +Boolean esActual
-    }
+### Evento
+- `id` : *UUID*
+- `fecha` : *Date* (YYYY-MM-DD)
+- `lugar` : *String?*
+- `titulo` : *String*
+- `descripcion` : *String?*
+- `prioridad` : *baja/media/alta*
+- `completado` : *Boolean*
 
-    class Ramo {
-        +String nombre
-        +String color [ Hex ]
-        +String estrategiaSolver [ uniform | heaviest_focus ] 
-    }
+### Evaluación
+- `id` : *UUID*
+- `peso` : *Float*
+- `valor_actual` : *Float?*
 
-    class Horario {
-        +Enum diaSemana [ Lunes..Sabado ]
-        +Time horaInicio
-        +Time horaFin
-        +String ubicacion [ Ej: Aula 204 ]
-        +String tipo [ Catedra/Lab/Ayudantia ]
-    }
+### Tag
+- `nombre` : *String*
+- `color` : *String*
 
-    class Evento {
-        +DateTime fechaHora
-        +String titulo
-        +String ubicacion
-        +String descripcion [ Ej: "Traer calculadora" ]
-    }
+### Reglas de evaluación
+- `id` : *UUID*
+- `tipo` : *NOTA_MINIMA_INDIVIDUAL_TAG/PROMEDIO_SIMPLE_TAG*
+- `valor_minimo` : *Float*
+> Notar que esto son las *Restricciones* que recibe **GradeSolver**
 
-    class Evaluacion {
-        +String nombre
-        +Float peso [ 0.0 - 1.0 ]
-        +Float nota [ Nullable ]
-        +List~String~ tags
-    }
+### Escala de notas
+- `nota_minima` : *Float*
+- `nota_maxima` : *Float*
+- `nota_aprobacion` : *Float*
+> Notar que esto es el *Contexto* que recibe **GradeSolver**
 
-    class Regla {
-        +Enum tipo [ global_avg | min_grade... ]
-        +Float target [ Ej: 55.0 ]
-        +String tagFilter [ Ej: "labs" ]
-    }
+### Contexto histórico evaluativo
+- `simulaciones` : *Integer*
+- `media_historica` : *Float*
+- `desviacion_estandar` : *Float*
+> Notar que esto es el *Perfil estadistico* que recibe **GradeSolver**
+ 
+### Predicción
+La predicción contiene diversa información, básicamente es el output de [GradeSolver](https://github.com/madmti/GradeSolver). Contiene información sobre espacio de soluciones, estrategias con distintos criterios y probabilidades.
 
-    class Prediccion {
-        +Enum estadoGlobal [ guaranteed | possible | impossible ]
-        +String mensajeLimitante [ Ej: "Falla por Min Lab" ]
-        +String estrategiaUsada
-    }
-
-    class EstadoRegla {
-        +String descripcionRegla
-        +Float puntajeActual
-        +Float objetivo
-        +Enum estado [ guaranteed | possible | impossible ]
-    }
-
-    class NotaSugerida {
-        +String nombreEvaluacion
-        +Float notaMinima
-    }
-```
