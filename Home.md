@@ -8,9 +8,12 @@ Los temas a tratar en esta wiki son:
 - [Requisitos Funcionales y No Funcionales](https://github.com/madmti/Ramo-Libre-Web/wiki/Requisitos)
 - [Diagramas de Secuencia](https://github.com/madmti/Ramo-Libre-Web/wiki/Diagramas-de-Secuencia)
 - [UI/UX](https://github.com/madmti/Ramo-Libre-Web/wiki/UI-UX)
-
-El análisis de este software lo estoy haciendo solo ;( así que probablemente van a haber muchas cosas que mejorar.
+- [Pruebas en LabUX](https://github.com/madmti/Ramo-Libre-Web/wiki/Pruebas-en-LabUX)
 
 ### Vision Actual
 
-Ahora mismo el proyecto cumple con lo mínimo. Aun así está en busca de mejorar en cualquier aspecto y detectar bugs. Sigue abierto a ideas/propuestas, todo sera escuchado y considerado. :handshake: 
+El Mínimo Producto Viable (MVP) está completado, ahora mismo el proyecto busca mejorar a través de distintos tipos de prueba, ademas de presentarse al publico objetivo con el propósito de generar interés en la evolución del mismo.
+
+Se mantiene lo de aceptar ideas, propuestas, sugerencias y demás. Cualquier aporte se tendrá en consideración. :handshake: 
+
+
