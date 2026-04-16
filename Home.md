@@ -10,3 +10,7 @@ Los temas a tratar en esta wiki son:
 - [UI/UX](https://github.com/madmti/Ramo-Libre-Web/wiki/UI-UX)
 
 El análisis de este software lo estoy haciendo solo ;( así que probablemente van a haber muchas cosas que mejorar.
+
+### Vision Actual
+
+Ahora mismo el proyecto cumple con lo mínimo. Aun así está en busca de mejorar en cualquier aspecto y detectar bugs. Sigue abierto a ideas/propuestas, todo sera escuchado y considerado. :handshake: 
