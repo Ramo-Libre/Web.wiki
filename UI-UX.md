@@ -17,6 +17,6 @@ Debe haber la menor fricción posible para poder utilizar los recursos/funcional
 
 ## Responsive
 
-Aquí la idea es dejarle la responsabilidad de adaptarse a la pantalla a los `+layouts.svelte`, para evitar aplicar "over-engineering" al ajustar la interfaz a distintas pantallas. Los `+pages.svelte` se preocupan del contenido y no de la pantalla del dispositivo.
+Aquí la idea es dejarle la responsabilidad de adaptarse a la pantalla a los `+layouts.svelte`, para evitar aplicar "over-engineering" al ajustar la interfaz a distintas pantallas. Los `+pages.svelte` se preocupan del contenido y no de la pantalla del dispositivo. En su defecto la responsabilidad de `+layouts.svelte` parasaria a `+pages.svelte` y la de `+pages.svelte` a los componentes dentro de `_components/`.
 
 Un ejemplo de esto es utilizar el root layout para utilizar un top-navbar en PC y un bottom-navbar en MOVIL simplemente cambiando la distribución del contenido y los items de la navegación, sean cual sean los componentes que estos contengan.
